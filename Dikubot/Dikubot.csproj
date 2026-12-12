@@ -37,7 +37,7 @@
         <PackageReference Include="Microsoft.AspNetCore.Components.Authorization" Version="6.0.1" />
         <PackageReference Include="Microsoft.AspNetCore.Http" Version="2.2.2" />
         <PackageReference Include="Microsoft.AspNetCore.Http.Features" Version="6.0.0-preview.4.21253.5" />
-        <PackageReference Include="Microsoft.Identity.Web" Version="1.21.1" />
+        <PackageReference Include="Microsoft.Identity.Web" Version="3.16.0" />
         <PackageReference Include="Microsoft.Identity.Web.MicrosoftGraph" Version="1.21.1" />
         <PackageReference Include="Microsoft.Identity.Web.UI" Version="1.21.1" />
         <PackageReference Include="Microsoft.VisualStudio.Web.CodeGeneration.Design" Version="6.0.1" />
